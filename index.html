@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/2f1aeeb082.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="Name.png" class="logo">
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <h1>Hi, I'm <span>Mithun <br></span></h1>
+                <p>BTECH COMPUTER SCIENCE AND ENGINEERING</p>
+            </div>
+        </div>
+    </div>
+
+    <!----------about------------>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="Mithun_Photo.jpeg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>
+                        BTech Computer Science Engineering graduate with a passion for innovative
+                        problem-solving and strong analytical skills, with expertise in programming and management.
+                    </p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('project')">Projects</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Python</span><br>Programming and automation</li>
+                            <li><span>HTML</span><br>Structuring web pages</li>
+                            <li><span>CSS</span><br>Designing and styling web interfaces</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="project">
+                        <ul>
+                            <li><span>Intrusion Detection System using Decision Tree Classifier</span><br>Achieved 94%
+                                accuracy in early threat detection using Python and Streamlit.</li>
+                            <li><span>Heart Disease Prediction using Machine Learning</span><br>Developed a predictive
+                                model achieving 89% accuracy.</li>
+                            <li><span>Smart Plant Monitoring System using IoT</span><br>Created an IoT system for
+                                real-time plant health monitoring.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>BTech in Computer Science and Engineering (2021–2025)</span><br>Karunya Institute
+                                of Technology and Sciences, Coimbatore<br>CGPA: 6.41 (Recent SGPA: 8.00)</li>
+                            <li><span>Class XII (2021)</span><br>SVGV Matriculation Higher Secondary School,
+                                Coimbatore<br>GPA: 83.5%</li>
+                            <li><span>Class X (2019)</span><br>Vivekananda Memorial Matriculation School, Ooty<br>GPA:
+                                79.8%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!----------------------projects------------------>
+    <div id="projects">
+        <div class="container">
+            <h1 class="sub-title">My Projects</h1>
+            <div class="projects-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Intrusion Detection System</h2>
+                    <p>Developed using Decision Tree Classifier with Streamlit, achieving 94% accuracy.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>Heart Disease Prediction</h2>
+                    <p>Built a machine learning model predicting heart disease with 89% accuracy.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store-ios"></i>
+                    <h2>Smart Plant Monitoring System</h2>
+                    <p>IoT-based project for real-time monitoring of soil and humidity conditions.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-------------work------------->
+    <div id="work">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1><br><br>
+            <div class="worklist">
+                <div class="work">
+                    <img src="ML.png">
+                    <div class="layer">
+                        <h3>Machine Learning Intern <br> YBI Foundation</h3>
+                        <p>Collaborated to design and deploy machine learning models using Python.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">View Certificate</a>
+        </div>
+    </div>
+
+    <!------------Contact-------------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact me</h1><br><br>
+                    <p><i class="fa-solid fa-envelope"></i> mithunramesh2028@gmail.com</p><br>
+                    <p><i class="fa-solid fa-phone"></i> 7867093128</p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/mithun28/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://x.com/Mithunrame18140"><i class="fa-brands fa-square-twitter"></i></a>
+                        <a href="https://www.instagram.com/mith__off/"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=100090663464006"><i
+                                class="fa-brands fa-facebook"></i></a>
+                    </div>
+                    <a href="Mithun_Resume.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Built by Mithun <i class="fa-solid fa-heart"></i></p>
+        </div>
+    </div>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <form name="submit-to-google-sheet">
+
+
+    </form>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbyMc6-IGP5wU6Zy0TNBVC7UrkQbgfNux4z6Xj8qNQ4CsaANFtzwhgMV4jigV2hubmd_/exec'
+        const form = document.forms['submit-to-google-sheet']
+
+        const msg = document.getElementById("msg")
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "Message sent successfully"
+                    setTimeout(function () {
+                        msg.innerHTML = ""
+                    }, 5000)
+                    form.reset()
+
+
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+</body>
+
+</html>
